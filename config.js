@@ -5,5 +5,5 @@
 // Leave it empty to switch visit statistics off; the page then asks nothing and loads nothing from Google.
 window.SITE_CONFIG = {
   FEEDBACK_ENDPOINT: "https://script.google.com/macros/s/AKfycbyL5fNTz3MTBJ0D0u-yJCkoUh_0qI4CgOJXq6qOzgSqCzvdEHnLwRzyNn_3gIy0gEjj/exec",
-  GA_MEASUREMENT_ID: ""
+  GA_MEASUREMENT_ID: "G-EV901KELZT"
 };
