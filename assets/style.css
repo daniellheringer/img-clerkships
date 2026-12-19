@@ -410,3 +410,79 @@ body.stats-open { padding-bottom: 120px; }
 @media (forced-colors: active) {
   .alert-row input { border-bottom: 1px solid CanvasText; }
 }
+
+/* Dusk style, matching juliozhang.com: night-blue to dusk sky with mountain layers behind the first screen,
+   near-black page, warm off-white text, light Avenir headings, off-white buttons with dark text */
+:root {
+  --font: Avenir, "Avenir Next", "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ink: #f4f1ec;
+  --muted: rgba(244, 241, 236, 0.78);
+  --line: rgba(244, 241, 236, 0.16);
+  --accent: #f4f1ec;
+  --accent-10: rgba(244, 241, 236, 0.08);
+  --accent-30: rgba(244, 241, 236, 0.45);
+  --accent-60: rgba(244, 241, 236, 0.7);
+  --on-accent: #0d0f15;
+  --warm: #f4f1ec;
+  --warm-hover: #ffffff;
+  --navy: #0d0f15;
+  --sand: #d9a77f;
+  --sage: #9fcfb0;
+  --night: #0d0f15;
+  --sky: radial-gradient(55% 34% at 42% 74%, rgba(196, 146, 108, 0.26), rgba(0, 0, 0, 0) 70%),
+         linear-gradient(#141a27 0%, #2a3244 30%, #43434d 54%, #5c4a42 74%, #352b2d 100%);
+}
+html { background: var(--night); }
+body { background: transparent; color: var(--ink); }
+body::before {
+  position: absolute; inset: 0 0 auto 0; height: max(100vh, 760px);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 420' preserveAspectRatio='none'%3E%3Cpath fill='%234b3e3a' d='M0,420 L0,239 16,243 32,244 48,241 64,234 80,225 96,215 112,207 128,201 144,198 160,199 176,202 192,206 208,209 224,211 240,211 256,209 272,206 288,203 304,200 320,200 336,201 352,203 368,205 384,205 400,203 416,197 432,186 448,172 464,156 480,139 496,123 512,110 528,100 544,93 560,88 576,84 592,80 608,76 624,70 640,65 656,59 672,56 688,55 704,58 720,65 736,74 752,84 768,94 784,102 800,106 816,107 832,105 848,101 864,96 880,93 896,91 912,92 928,95 944,100 960,104 976,107 992,109 1008,109 1024,109 1040,109 1056,112 1072,118 1088,128 1104,141 1120,157 1136,174 1152,191 1168,205 1184,216 1200,224 1216,228 1232,230 1248,231 1264,232 1280,234 1296,237 1312,240 1328,242 1344,243 1360,240 1376,234 1392,225 1408,215 1424,204 1440,195 1456,189 1472,187 1488,188 1504,192 1520,197 1536,201 1552,204 1568,204 1584,201 1600,197 L1600,420Z'/%3E%3Cpath fill='%23352b2d' d='M0,420 L0,270 16,266 32,258 48,249 64,241 80,235 96,230 112,225 128,219 144,210 160,198 176,184 192,171 208,161 224,156 240,157 256,162 272,169 288,175 304,179 320,181 336,182 352,184 368,189 384,196 400,206 416,215 432,221 448,223 464,221 480,216 496,211 512,208 528,209 544,213 560,220 576,228 592,234 608,238 624,240 640,243 656,247 672,255 688,266 704,278 720,289 736,297 752,299 768,296 784,290 800,282 816,274 832,269 848,265 864,261 880,255 896,247 912,236 928,223 944,212 960,204 976,200 992,201 1008,205 1024,210 1040,213 1056,212 1072,209 1088,204 1104,199 1120,197 1136,196 1152,198 1168,198 1184,197 1200,191 1216,183 1232,173 1248,164 1264,159 1280,160 1296,165 1312,173 1328,182 1344,190 1360,196 1376,201 1392,206 1408,214 1424,224 1440,237 1456,252 1472,264 1488,273 1504,276 1520,274 1536,270 1552,265 1568,261 1584,260 1600,261 L1600,420Z'/%3E%3Cpath fill='%23221e24' d='M0,420 L0,289 16,283 32,277 48,273 64,272 80,273 96,272 112,269 128,264 144,260 160,258 176,262 192,270 208,282 224,294 240,304 256,310 272,313 288,317 304,321 320,328 336,334 352,337 368,337 384,331 400,323 416,315 432,311 448,310 464,312 480,315 496,316 512,315 528,311 544,308 560,307 576,308 592,311 608,312 624,309 640,302 656,291 672,279 688,269 704,264 720,261 736,261 752,261 768,259 784,257 800,256 816,259 832,266 848,277 864,289 880,299 896,304 912,305 928,304 944,304 960,305 976,308 992,312 1008,314 1024,314 1040,310 1056,307 1072,306 1088,309 1104,316 1120,325 1136,333 1152,336 1168,336 1184,332 1200,328 1216,325 1232,324 1248,322 1264,318 1280,310 1296,298 1312,285 1328,273 1344,266 1360,264 1376,265 1392,268 1408,270 1424,270 1440,269 1456,269 1472,271 1488,277 1504,284 1520,290 1536,292 1552,290 1568,285 1584,280 1600,277 L1600,420Z'/%3E%3Cpath fill='%2314141b' d='M0,420 L0,368 16,368 32,366 48,362 64,358 80,357 96,359 112,364 128,368 144,368 160,363 176,357 192,352 208,349 224,346 240,342 256,336 272,328 288,323 304,322 320,326 336,333 352,339 368,343 384,345 400,347 416,350 432,355 448,359 464,361 480,358 496,354 512,352 528,353 544,358 560,365 576,370 592,372 608,372 624,371 640,373 656,375 672,374 688,370 704,362 720,351 736,343 752,338 768,337 784,337 800,336 816,335 832,333 848,334 864,338 880,343 896,347 912,347 928,344 944,339 960,336 976,338 992,341 1008,346 1024,349 1040,351 1056,353 1072,359 1088,367 1104,375 1120,381 1136,382 1152,378 1168,372 1184,367 1200,365 1216,363 1232,360 1248,355 1264,349 1280,344 1296,344 1312,347 1328,351 1344,353 1360,351 1376,346 1392,340 1408,337 1424,336 1440,335 1456,334 1472,330 1488,327 1504,327 1520,332 1536,341 1552,350 1568,358 1584,362 1600,364 L1600,420Z'/%3E%3C/svg%3E") bottom / 100% 42% no-repeat, var(--sky);
+}
+.flow { background: linear-gradient(#141a27 0%, #232a3a 55%, #2e2a31 100%); }
+h1, main h2, .row h3, .about h3, .q-title { font-weight: 300; color: var(--ink); }
+h1 { font-size: clamp(36px, 5.6vw, 60px); letter-spacing: -0.012em; line-height: 1.12; }
+main h2 { font-size: 32px; letter-spacing: -0.008em; }
+.row h3 { font-size: 26px; letter-spacing: -0.005em; }
+.about h3 { font-size: 19px; }
+.q-num { font-weight: 400; color: var(--muted); }
+a { color: var(--ink); text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.ok { background: var(--ink); color: var(--night); border-radius: 6px; font-weight: 600; box-shadow: none; }
+.ok:hover { background: #ffffff; }
+.facts dd { font-weight: 500; }
+.facts dd.na { font-weight: 300; color: var(--muted); }
+.facts dd.req::before { background: var(--sand); }
+.facts dd.free::before { background: var(--sage); }
+.flag::before { background: var(--sand); }
+.chip span, .choice { border-radius: 6px; }
+.chip input:checked + span, .choice[aria-pressed=true], .choice[aria-checked=true] { background: var(--ink); color: var(--night); font-weight: 600; }
+.chip:hover input:checked + span, .choice[aria-pressed=true]:hover, .choice[aria-checked=true]:hover { background: #ffffff; }
+.choice[aria-checked=true] .key { background: var(--night); border-color: var(--night); color: var(--ink); }
+.flow-progress div { background: var(--sand); }
+.changes time { font-weight: 500; color: var(--muted); }
+.st { fill: rgba(244, 241, 236, 0.12); stroke: rgba(13, 15, 21, 0.55); }
+.st.has { fill: rgba(244, 241, 236, 0.9); }
+.st.has:hover { fill: #ffffff; }
+.st.sel, .st.sel:hover { fill: var(--sand); }
+.st.has:focus-visible { outline-color: var(--ink); stroke: var(--night); }
+.tags li { color: var(--ink); background: rgba(244, 241, 236, 0.1); box-shadow: 0 0 0 1px rgba(244, 241, 236, 0.28) inset; font-weight: 500; }
+.quotes li { border-left-color: rgba(244, 241, 236, 0.4); }
+.stats-bar { background: #161922; color: var(--ink); border-top: 1px solid var(--line); box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.45); }
+.alert-row input:focus { border-bottom-color: var(--ink); }
+.foot { border-top-color: var(--line); }
+.top-action {
+  position: absolute; top: 24px; right: 32px; z-index: 5; background: var(--ink); color: var(--night);
+  font-size: 14px; font-weight: 600; line-height: 1.2; padding: 10px 16px; border-radius: 6px; text-decoration: none;
+}
+.top-action:hover { background: #ffffff; }
+@media (max-width: 600px) {
+  .top-action { top: 16px; right: 20px; }
+  .welcome { padding-top: 76px; }
+  body::before { height: max(100svh, 640px); background-size: 100% 30%, auto, auto; }
+}
+@media (pointer: coarse) {
+  .top-action { padding: 13px 16px; }
+}
+@media (forced-colors: active) {
+  .top-action { border: 1px solid ButtonText; }
+}
+.map svg:focus, .map svg:focus-visible { outline: none; } /* the map itself is not a control; its states are */
